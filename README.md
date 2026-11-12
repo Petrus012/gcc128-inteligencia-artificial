@@ -11,6 +11,8 @@ Computação da Universidade Federal de Lavras (UFLA).
 | 02 | [Agrupamento K-Means](./02-kmeans-clusterizacao) | K-Means implementado do zero, com k-means++, Método do Cotovelo e Silhouette | Python, NumPy, Matplotlib, PCA |
 | 03 | [Classificação com MLP](./03-mlp-classificacao) | Rede neural MLPClassifier nas bases Iris e Wine, comparada com o KNN do TP01 | Python, Scikit-learn, Matplotlib |
 | 04 | [Agentes Inteligentes](./04-agentes-inteligentes) | Equipe de agentes com supervisor que decide a rota em execução | Python, LangGraph, LangChain, Groq |
+| 05 | [Jogo dos Oito](./05-jogo-dos-oito) | BFS e A* com Distância de Manhattan, com interface gráfica | Python, tkinter |
+
 
 ## Organização
 
