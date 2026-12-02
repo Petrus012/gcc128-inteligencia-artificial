@@ -12,6 +12,7 @@ Computação da Universidade Federal de Lavras (UFLA).
 | 03 | [Classificação com MLP](./03-mlp-classificacao) | Rede neural MLPClassifier nas bases Iris e Wine, comparada com o KNN do TP01 | Python, Scikit-learn, Matplotlib |
 | 04 | [Agentes Inteligentes](./04-agentes-inteligentes) | Equipe de agentes com supervisor que decide a rota em execução | Python, LangGraph, LangChain, Groq |
 | 05 | [Jogo dos Oito](./05-jogo-dos-oito) | BFS e A* com Distância de Manhattan, com interface gráfica | Python, tkinter |
+| 06 | [Algoritmo Genético](./06-algoritmo-genetico) | AG binário com roleta, cruzamento, mutação e elitismo; análise de parâmetros | Python |
 
 
 ## Organização
